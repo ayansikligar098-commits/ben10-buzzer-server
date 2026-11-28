@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: ben10-buzzer-server
+    env: docker
+    plan: free
+    repo: https://github.com/ayansikligar098-commits/ben10-buzzer-server
+    branch: main
+    healthCheckPath: /health
+    dockerfilePath: ./Dockerfile
